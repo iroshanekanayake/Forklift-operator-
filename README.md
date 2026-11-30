@@ -154,3 +154,7 @@ Lion Brewery (Biyagama). A phone-friendly web app (PWA) for the daily 21-point f
 
 ## OPERATOR APP (this zip)
 Operator-only build: Inspect, Weekly, Today and Language. Home, Monthly and Settings do not exist in it. Upload these files to its OWN repository (not the main app's), keep GitHub Pages on.
+
+## v10-8: security
+- Firestore rules tightened (FIRESTORE_RULES.txt): delete and shared-settings changes need a supervisor Email/Password login. Operators can only add reports and correct them for 60 minutes.
+- Supervisor app: Settings > Cloud supervisor login. Replace SUPERVISOR_EMAIL_HERE in the rules with the real email first.
